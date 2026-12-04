@@ -1,4 +1,4 @@
-# ❤️ Heart Disease Analysis Dashboard | Python - SQL - Power BI
+# ❤️ Heart Disease Analysis | Python - SQL - Power BI
 
 ## 📌 Project Overview
 
